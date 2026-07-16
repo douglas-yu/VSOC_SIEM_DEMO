@@ -14,7 +14,7 @@ This workspace contains a PySide6 desktop application that simulates a Vehicle C
 ## Run
 
 ```powershell
-c:/Users/yztrfm/Documents/PythonAPP/VSOC_SIEM_DEMO/.venv/Scripts/python.exe main.py
+python.exe main.py
 ```
 
 ## Training usage
